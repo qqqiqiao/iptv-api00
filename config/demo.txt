@@ -1,4 +1,4 @@
-📺央视频道,#genre#
+央视,#genre#
 CCTV-1
 CCTV-2
 CCTV-3
@@ -9,6 +9,7 @@ CCTV-7
 CCTV-8
 CCTV-9
 CCTV-10
+CCTV-11
 CCTV-12
 CCTV-13
 CCTV-14
@@ -16,7 +17,7 @@ CCTV-14
 风云剧场
 怀旧剧场
 
-📡卫视频道,#genre#
+卫视,#genre#
 广东卫视
 深圳卫视
 香港卫视
