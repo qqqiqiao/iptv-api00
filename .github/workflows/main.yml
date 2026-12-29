@@ -7,9 +7,14 @@ name: Generate playlist manually
 # ⚠️NOTICE: Do NOT add `on: schedule` cron triggers in forked repositories.
 # Publish generated results only through a Pages artifact, a per-run release, or an external endpoint; never commit them to Git.
 # Use Docker, the CLI, the GUI, or external object storage for frequent or scheduled runs.
+#
+# 本仓库（qqqiqiao/iptv-api00）自行开启每日定时运行，结果仍只发布到 Pages 与每次独立 Release，不提交回 Git。
 
 on:
   workflow_dispatch:
+  schedule:
+    # 每天北京时间 06:30 自动生成（cron 为 UTC，22:30 UTC = 次日北京 06:30）
+    - cron: '30 22 * * *'
 
 permissions:
   contents: read
