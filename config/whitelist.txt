@@ -1,5 +1,5 @@
 # 接口白名单：频道名,接口地址
-# 顺序 = 播放器优先级：先按持续码率（防卡顿），再按首字节起播速度排
+# 顺序 = 播放器优先级：先按实测可播+稳定，再按起播速度
 CCTV-1,http://192.168.1.22:1905/relay/ysp-cctv1.m3u8
 CCTV-1,http://124.165.251.82:85/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV-2,http://192.168.1.22:1905/relay/ysp-cctv2.m3u8
@@ -10,9 +10,9 @@ CCTV-4,http://192.168.1.22:1905/relay/ysp-cctv4.m3u8
 CCTV-4,http://124.165.251.82:85/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV-5,http://192.168.1.22:1905/relay/ysp-cctv5.m3u8
 CCTV-5,http://124.165.251.82:85/tsfile/live/0005_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV-6,http://192.168.1.22:1905/relay/ysp-cctv6.m3u8
 CCTV-6,http://222.169.85.8:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV-6,http://124.165.251.82:85/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV-6,http://192.168.1.22:1905/relay/ysp-cctv6.m3u8
 CCTV-7,http://192.168.1.22:1905/relay/ysp-cctv7.m3u8
 CCTV-7,http://124.165.251.82:85/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV-8,http://192.168.1.22:1905/relay/ysp-cctv8.m3u8
@@ -55,6 +55,12 @@ CCTV-14,http://124.165.251.82:85/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&a
 新疆卫视,http://218.84.12.186:8001/hls/main/playlist.m3u8
 西藏卫视,https://live.vtibet.cn/live/ZYWS20261016.stream.m3u8
 西藏卫视,http://112.27.5.218:9901/tsfile/live/0111_1.m3u8?key=txiptv&playlive=1&authid=0
+第一剧场,https://live.264788.xyz/channel/diyijuchang?streamid=e9b0fb1ca135a4aeae12944494883794&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+第一剧场,https://live.264788.xyz/channel/diyijuchang?streamid=d81e188b59ece96b7e8f1ce34aea3ef8&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
 第一剧场,http://192.168.1.22:1905/relay/ysp-cctvdyjc.m3u8
+风云剧场,https://live.264788.xyz/channel/fengyunjuchang?streamid=31e7b5b7032d25dd215a4069cdee1a48&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
 风云剧场,http://192.168.1.22:1905/relay/ysp-cctvfyjc.m3u8
+怀旧剧场,https://live.264788.xyz/channel/huaijiujuchang?streamid=7e5d1abdddde08f588234f3f640f75ff&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
 怀旧剧场,http://192.168.1.22:1905/relay/ysp-cctvhjjc.m3u8
+四川卫视,https://live.264788.xyz/channel/sichuanweishi4k?streamid=401bf692a1a8b91298f26077d53316d6&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+四川卫视,https://live.264788.xyz/channel/sichuanweishi4k?streamid=21be5901ee81559c827dc84e46f26452&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
