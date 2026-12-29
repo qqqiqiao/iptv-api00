@@ -1,7 +1,7 @@
 # 接口白名单：频道名,接口地址
 # 顺序 = 播放器优先级：先按实测可播+稳定，再按起播速度
-CCTV-1,http://192.168.1.22:1905/relay/ysp-cctv1.m3u8
 CCTV-1,http://124.165.251.82:85/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV-1,http://192.168.1.22:1905/relay/ysp-cctv1.m3u8
 CCTV-2,http://192.168.1.22:1905/relay/ysp-cctv2.m3u8
 CCTV-2,http://124.165.251.82:85/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV-3,http://192.168.1.22:1905/relay/ysp-cctv3.m3u8
@@ -10,8 +10,8 @@ CCTV-4,http://192.168.1.22:1905/relay/ysp-cctv4.m3u8
 CCTV-4,http://124.165.251.82:85/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV-5,http://192.168.1.22:1905/relay/ysp-cctv5.m3u8
 CCTV-5,http://124.165.251.82:85/tsfile/live/0005_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV-6,http://222.169.85.8:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV-6,http://124.165.251.82:85/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV-6,http://222.169.85.8:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV-6,http://192.168.1.22:1905/relay/ysp-cctv6.m3u8
 CCTV-7,http://192.168.1.22:1905/relay/ysp-cctv7.m3u8
 CCTV-7,http://124.165.251.82:85/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -26,8 +26,8 @@ CCTV-12,http://124.165.251.82:85/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&a
 CCTV-13,http://ali-m-l.cztv.com/channels/lantian/channel21/1080p.m3u8
 CCTV-13,http://192.168.1.22:1905/relay/ysp-cctv13.m3u8
 CCTV-13,http://124.165.251.82:85/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV-14,http://192.168.1.22:1905/relay/ysp-cctv14.m3u8
 CCTV-14,http://124.165.251.82:85/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV-14,http://192.168.1.22:1905/relay/ysp-cctv14.m3u8
 广东卫视,http://192.168.1.22:1905/proxy/gdtv-43.m3u8
 深圳卫视,http://192.168.1.22:1905/proxy/sztv-7867.m3u8
 香港卫视,http://192.168.1.22:1905/proxy/hkstv-live.m3u8
