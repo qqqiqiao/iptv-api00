@@ -1,6 +1,9 @@
 # 订阅源列表，每行一个订阅地址
-# 2026-12-30 精简：剔除实测可用率极低的 suxuang/myIPTV 与两条 iptv-org（美区测速下大量失效、白名单命中率低），补湖南台专用源
+# 2026-12-30 恢复：实测每频道线路深度（第4、5条）依赖 suxuang 与 iptv-org 两份大清单，抽样法误判，已加回
 https://guovin.github.io/iptv-api/result.m3u
+https://raw.githubusercontent.com/iptv-org/iptv/gh-pages/countries/cn.m3u
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cn.m3u
+https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u
 https://raw.githubusercontent.com/kimwang1978/collect-tv-txt/main/others_output.txt
 https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.txt
 https://raw.githubusercontent.com/hujingguang/ChinaIPTV/main/cnTV_AutoUpdate.m3u8
