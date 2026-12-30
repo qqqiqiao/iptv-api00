@@ -13,7 +13,8 @@ on:
   workflow_dispatch:
   schedule:
     # 每天北京时间 06:30 自动生成（cron 为 UTC，22:30 UTC = 次日北京 06:30）
-    - cron: '30 22 * * *'
+    # 2026-12-30 重新注册定时（GitHub 未触发 schedule，改 cron 写法等价重新登记；0-6 = 每天）
+    - cron: '30 22 * * 0-6'
 
 permissions:
   contents: read
